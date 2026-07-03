@@ -1,0 +1,15 @@
+hello=Hello! How can I help you?
+hi=Hi! Nice to meet you.
+good morning=Good Morning!
+good evening=Good Evening!
+bye=Goodbye! Have a nice day.
+thanks=You're Welcome.
+thank you=Happy to help.
+name=My name is Java AI ChatBot.
+who are you=I am a Rule Based AI ChatBot.
+java=Java is an object-oriented programming language.
+oop=OOP stands for Object-Oriented Programming.
+project=This is a Java AI ChatBot project.
+hotel=Hotel Reservation System is another Java project.
+gui=GUI stands for Graphical User Interface.
+file=I store my knowledge inside responses.txt.
